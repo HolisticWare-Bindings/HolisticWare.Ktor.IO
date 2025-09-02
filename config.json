@@ -1,0 +1,86 @@
+[
+	{
+		"mavenRepositoryType" : "MavenCentral",
+		"slnFile" : "generated/HolisticWare.sln",
+		"templates" : 
+		[
+			{
+				"templateFile": "source/Project.cshtml",
+				"outputFileRule" : "generated/{groupid}.{artifactid}/{groupid}.{artifactid}.csproj"
+			}
+		],
+		"artifacts" : 
+		[
+			{
+				"groupId" : "io.ktor",
+				"artifactId" : "ktor-client-core",
+				"version" : "3.2.3",
+				"nugetVersion" : "3.2.3",
+				"nugetId" : "HolisticWare.Ktor.IO.Client.Core",
+		        "type": "androidlibrary"
+			},
+			{
+				"groupId" : "io.ktor",
+				"artifactId" : "ktor-client-websockets",
+				"version" : "3.2.3",
+				"nugetVersion" : "3.2.3",
+				"nugetId" : "HolisticWare.Ktor.IO.Client.WebSockets",
+		        "type": "androidlibrary"
+			},
+			{
+				"groupId" : "io.ktor",
+				"artifactId" : "ktor-client-content-negotiation",
+				"version" : "3.2.3",
+				"nugetVersion" : "3.2.3",
+				"nugetId" : "HolisticWare.Ktor.IO.Client.Content.Negotiation",
+		        "type": "androidlibrary"
+			},
+			{
+				"groupId" : "io.ktor",
+				"artifactId" : "ktor-serialization-kotlinx-json",
+				"version" : "3.2.3",
+				"nugetVersion" : "3.2.3",
+				"nugetId" : "HolisticWare.Ktor.IO.Client.KotlinX.JSON",
+		        "type": "androidlibrary"
+			},
+			{
+				"groupId" : "io.ktor",
+				"artifactId" : "ktor-client-logging",
+				"version" : "3.2.3",
+				"nugetVersion" : "3.2.3",
+				"nugetId" : "HolisticWare.Ktor.IO.Client.Logging",
+		        "type": "androidlibrary"
+			},
+			{
+				"groupId": "org.jetbrains.kotlin",
+				"artifactId": "kotlin-stdlib",
+				"version": "2.2.0",
+				"nugetVersion": "2.2.0",
+				"nugetId": "Xamarin.Kotlin.StdLib",
+				"dependencyOnly": true
+			}
+		],
+		"licenses": 
+		[
+			{
+				"name": "The Apache Software License, Version 2.0",
+				"file": "source/licenses/apache-2.0.txt",
+				"spdx": "Apache-2.0"
+			}
+		],
+		"templateSets": 
+		[
+			{
+				"name": "default",
+				"mavenRepositoryType": "MavenCentral",
+				"templates": 
+				[
+					{
+						"templateFile": "source/Project.cshtml",
+						"outputFileRule": "generated/{groupid}.{artifactid}/{groupid}.{artifactid}.csproj"
+					}
+				]
+			}
+		]
+	}
+]
